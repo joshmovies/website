@@ -2,7 +2,7 @@
 
 A stand-in copy of the Hostinger site, taken 24 December 2026. It keeps joshuaediale.com online between the Hostinger plan ending (8 January 2027) and the return to Hostinger (planned by the end of January 2027).
 
-Test address: https://joshmovies.github.io/website/
+Test address: https://joshuaediale.github.io/
 
 - Every page, image and font is stored here. Nothing loads from Hostinger.
 - `site.js` runs the phone menu, the YouTube player and the contact form. The form opens WhatsApp with the message filled in.
@@ -13,7 +13,7 @@ Test address: https://joshmovies.github.io/website/
 1. In the repo's Settings > Pages, set the custom domain to `joshuaediale.com`.
 2. In Hostinger > Domains > DNS, change only the records for `@` and `www`. Write down the old values first.
    - `@` A records: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-   - `www` CNAME: joshmovies.github.io
+   - `www` CNAME: joshuaediale.github.io
 3. Leave `blog`, `jcos`, MX, SPF, DKIM and the nameservers alone.
 4. Turn on Enforce HTTPS once GitHub has made the certificate.
 
