@@ -1,8 +1,0 @@
-html:not(.js) .transition{opacity:1!important;transform:none!important}
-.wa-note{margin-top:12px;color:#ccc;font:14px Inter,sans-serif}
-.form-err{color:#ff9d5c;font:14px Inter,sans-serif;margin:8px 0}
-.post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:46px 32px;width:min(1224px,calc(100% - 32px));margin:0 auto}
-.post-card{color:#fff;text-decoration:none;font:16px/1.4 Roboto,sans-serif}
-.post-card img{width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;display:block;margin-bottom:20px}
-.post-card h3{font:500 24px/1.3 Roboto,sans-serif;margin:14px 0 10px;color:#fff}.post-card small{display:block;margin-top:10px;font-size:15px}
-.post-card:hover h3{color:#ff8000}
